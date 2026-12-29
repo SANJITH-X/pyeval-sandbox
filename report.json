@@ -1,0 +1,56 @@
+[
+  {
+    "task": "task_01_clamp",
+    "candidate": "buggy.py",
+    "status": "PARTIAL",
+    "pytest_reward": 0.5,
+    "ast_penalty": 0.0,
+    "final_reward": 0.5,
+    "passed": 2,
+    "failed": 2,
+    "errors": 0,
+    "duration_sec": 1.0913,
+    "notes": []
+  },
+  {
+    "task": "task_01_clamp",
+    "candidate": "fixed_solution",
+    "status": "PASS",
+    "pytest_reward": 1.0,
+    "ast_penalty": 0.0,
+    "final_reward": 1.0,
+    "passed": 4,
+    "failed": 0,
+    "errors": 0,
+    "duration_sec": 0.847,
+    "notes": []
+  },
+  {
+    "task": "task_02_chunking",
+    "candidate": "buggy.py",
+    "status": "PARTIAL",
+    "pytest_reward": 0.6,
+    "ast_penalty": 0.5,
+    "final_reward": 0.1,
+    "passed": 3,
+    "failed": 2,
+    "errors": 0,
+    "duration_sec": 0.8272,
+    "notes": [
+      "SyntaxError: invalid non-printable character U+FEFF"
+    ]
+  },
+  {
+    "task": "task_02_chunking",
+    "candidate": "fixed_solution",
+    "status": "PASS",
+    "pytest_reward": 1.0,
+    "ast_penalty": 0.0,
+    "final_reward": 1.0,
+    "passed": 5,
+    "failed": 0,
+    "errors": 0,
+    "duration_sec": 0.696,
+    "notes": []
+  }
+]
